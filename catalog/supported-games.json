@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:45:14Z",
+  "generatedAt": "2026-12-06T20:40:43Z",
   "source": {
     "repository": "xinerqu/ns2ios-shell",
     "branch": "main",
-    "commit": "9076e4ffd38f14027af6d23e9ef10af21d60441d",
+    "commit": "e7ce98ab3d6016c509ac3d75d0453ae12cd7d6c4",
     "profilesPath": "dm/games"
   },
   "count": 455,
