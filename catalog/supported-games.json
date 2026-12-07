@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:40:43Z",
+  "generatedAt": "2026-12-07T08:29:18Z",
   "source": {
     "repository": "xinerqu/ns2ios-shell",
     "branch": "main",
-    "commit": "e7ce98ab3d6016c509ac3d75d0453ae12cd7d6c4",
+    "commit": "099f368982dd6c91f7f9eca5ad0d3a6af5b5fcdd",
     "profilesPath": "dm/games"
   },
-  "count": 455,
+  "count": 499,
   "statusDefinitions": {
     "profile_available": "A game.tsv and shader_map.tsv exist in the upstream profile folder. This is not a guarantee of successful operation on every device.",
     "profile_partial": "The upstream folder exists, but one or more core profile files are missing.",
@@ -66,6 +66,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100000011D90000/README.md"
     },
     {
+      "titleId": "0100001019F6E000",
+      "name": "Horizon Chase 2",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100001019F6E000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100001019F6E000/README.md"
+    },
+    {
       "titleId": "0100005027A18000",
       "name": "Graveyard Keeper 2",
       "profileStatus": "profile_partial",
@@ -81,6 +98,40 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100005027A18000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100005027A18000/README.md"
+    },
+    {
+      "titleId": "010001701248C000",
+      "name": "Super Monkey Ball Banana Mania",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010001701248C000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010001701248C000/README.md"
+    },
+    {
+      "titleId": "010002D00632E000",
+      "name": "Yoku's Island Express",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010002D00632E000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010002D00632E000/README.md"
     },
     {
       "titleId": "010003402954C000",
@@ -185,6 +236,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010006E0230AC000/README.md"
     },
     {
+      "titleId": "0100073011382000",
+      "name": "Fitness Boxing 2: Rhythm & Exercise",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100073011382000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100073011382000/README.md"
+    },
+    {
       "titleId": "010008C01E742000",
       "name": "Pokémon Friends",
       "profileStatus": "profile_partial",
@@ -219,6 +287,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100092021C80000/README.md"
     },
     {
+      "titleId": "01000A001E978000",
+      "name": "MIO: Memories in Orbit",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000A001E978000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000A001E978000/README.md"
+    },
+    {
       "titleId": "01000A10041EA000",
       "name": "The Elder Scrolls V: Skyrim",
       "profileStatus": "profile_partial",
@@ -234,6 +319,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000A10041EA000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000A10041EA000/README.md"
+    },
+    {
+      "titleId": "01000AA018F24000",
+      "name": "SANABI",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000AA018F24000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000AA018F24000/README.md"
     },
     {
       "titleId": "01000B20117B8000",
@@ -268,6 +370,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000B900D8B0000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000B900D8B0000/README.md"
+    },
+    {
+      "titleId": "01000C0029156000",
+      "name": "Dicevaders",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000C0029156000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000C0029156000/README.md"
     },
     {
       "titleId": "01000D3015088000",
@@ -319,6 +438,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000F1021FB0000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000F1021FB0000/README.md"
+    },
+    {
+      "titleId": "010010A00A95E000",
+      "name": "Sayonara Wild Hearts",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010010A00A95E000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010010A00A95E000/README.md"
     },
     {
       "titleId": "0100111004460000",
@@ -525,6 +661,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010016E004796000/README.md"
     },
     {
+      "titleId": "010017A0128C4000",
+      "name": "JoJo's Bizarre Adventure: All-Star Battle R",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010017A0128C4000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010017A0128C4000/README.md"
+    },
+    {
       "titleId": "0100182014022000",
       "name": "Grand Theft Auto: Vice City – The Definitive Edition",
       "profileStatus": "profile_partial",
@@ -540,6 +693,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100182014022000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100182014022000/README.md"
+    },
+    {
+      "titleId": "0100183010F12000",
+      "name": "JUMP FORCE Deluxe Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100183010F12000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100183010F12000/README.md"
     },
     {
       "titleId": "0100187003A36000",
@@ -1203,6 +1373,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01002EF01A316000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01002EF01A316000/README.md"
+    },
+    {
+      "titleId": "01002FC00412C000",
+      "name": "Little Nightmares",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01002FC00412C000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01002FC00412C000/README.md"
     },
     {
       "titleId": "0100300012F2A000",
@@ -2854,6 +3041,91 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010065A014024000/README.md"
     },
     {
+      "titleId": "010066101A55A000",
+      "name": "Little Nightmares III",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010066101A55A000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010066101A55A000/README.md"
+    },
+    {
+      "titleId": "0100670014482000",
+      "name": "Assassin’s Creed® The Ezio Collection",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100670014482000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100670014482000/README.md"
+    },
+    {
+      "titleId": "0100670014482001",
+      "name": "Assassin’s Creed Brotherhood",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100670014482001",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100670014482001/README.md"
+    },
+    {
+      "titleId": "0100670014482002",
+      "name": "Assassin’s Creed Revelations",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100670014482002",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100670014482002/README.md"
+    },
+    {
+      "titleId": "0100670014482003",
+      "name": "Assassin’s Creed Revelations — The Lost Archive",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100670014482003",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100670014482003/README.md"
+    },
+    {
       "titleId": "010067300059A000",
       "name": "Mario + Rabbids Kingdom Battle",
       "profileStatus": "profile_partial",
@@ -4146,6 +4418,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01008C2019598000/README.md"
     },
     {
+      "titleId": "01008C50239BE000",
+      "name": "Plants vs. Zombies: Replanted for Nintendo Switch™",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01008C50239BE000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01008C50239BE000/README.md"
+    },
+    {
       "titleId": "01008CB0156BC000",
       "name": "The Legend of Heroes: Trails into Reverie",
       "profileStatus": "profile_partial",
@@ -4178,6 +4467,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01008CB01E52E000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01008CB01E52E000/README.md"
+    },
+    {
+      "titleId": "01008CD0172D6000",
+      "name": "DREDGE",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01008CD0172D6000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01008CD0172D6000/README.md"
     },
     {
       "titleId": "01008CF01BAAC000",
@@ -4280,6 +4586,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01008DD013200000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01008DD013200000/README.md"
+    },
+    {
+      "titleId": "01008F1008DA6000",
+      "name": "Darkest Dungeon",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01008F1008DA6000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01008F1008DA6000/README.md"
     },
     {
       "titleId": "01008F2005154000",
@@ -4673,6 +4996,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010096F00FF22000/README.md"
     },
     {
+      "titleId": "010097100EDD6000",
+      "name": "Little Nightmares II",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010097100EDD6000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010097100EDD6000/README.md"
+    },
+    {
       "titleId": "01009720213B0000",
       "name": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
       "profileStatus": "profile_partial",
@@ -5030,6 +5370,40 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100A3D008C5C000/README.md"
     },
     {
+      "titleId": "0100A3E015E2C000",
+      "name": "MIYAMOTO",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100A3E015E2C000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100A3E015E2C000/README.md"
+    },
+    {
+      "titleId": "0100A5B00BDC6000",
+      "name": "FINAL FANTASY VII",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100A5B00BDC6000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100A5B00BDC6000/README.md"
+    },
+    {
       "titleId": "0100A5C00D162000",
       "name": "Cuphead",
       "profileStatus": "profile_partial",
@@ -5234,6 +5608,57 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100ABF008968000/README.md"
     },
     {
+      "titleId": "0100AC20128AC000",
+      "name": "CHRONO CROSS: THE RADICAL DREAMERS EDITION",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100AC20128AC000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100AC20128AC000/README.md"
+    },
+    {
+      "titleId": "0100AC20128AC001",
+      "name": "CHRONO CROSS",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100AC20128AC001",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100AC20128AC001/README.md"
+    },
+    {
+      "titleId": "0100AC20128AC002",
+      "name": "RADICAL DREAMERS",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100AC20128AC002",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100AC20128AC002/README.md"
+    },
+    {
       "titleId": "0100ACD0163D0000",
       "name": "Batman: Arkham Knight",
       "profileStatus": "profile_partial",
@@ -5368,6 +5793,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100B04011742000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100B04011742000/README.md"
+    },
+    {
+      "titleId": "0100B1A00D8CE000",
+      "name": "DOOM: Eternal",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100B1A00D8CE000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100B1A00D8CE000/README.md"
     },
     {
       "titleId": "0100B1C0249B4000",
@@ -5965,6 +6407,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100C6F01C4F8001/README.md"
     },
     {
+      "titleId": "0100C9801FEE6000",
+      "name": "Yakuza Kiwami",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100C9801FEE6000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100C9801FEE6000/README.md"
+    },
+    {
       "titleId": "0100C9A00ECE6000",
       "name": "Nintendo 64 – Nintendo Classics",
       "profileStatus": "profile_partial",
@@ -6322,6 +6781,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100D2C024D06000/README.md"
     },
     {
+      "titleId": "0100D2D009028000",
+      "name": "INSIDE",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100D2D009028000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100D2D009028000/README.md"
+    },
+    {
       "titleId": "0100D2D0190A4000",
       "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
       "profileStatus": "profile_partial",
@@ -6577,6 +7053,108 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DAE01E4C8000/README.md"
     },
     {
+      "titleId": "0100DBD024EF6000",
+      "name": "BLUE REFLECTION Quartet",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DBD024EF6000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DBD024EF6000/README.md"
+    },
+    {
+      "titleId": "0100DBD024EF6001",
+      "name": "BLUE REFLECTION Quartet",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DBD024EF6001",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DBD024EF6001/README.md"
+    },
+    {
+      "titleId": "0100DBD024EF6002",
+      "name": "BLUE REFLECTION Quartet",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DBD024EF6002",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DBD024EF6002/README.md"
+    },
+    {
+      "titleId": "0100DBD024EF6003",
+      "name": "BLUE REFLECTION Quartet",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DBD024EF6003",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DBD024EF6003/README.md"
+    },
+    {
+      "titleId": "0100DBD024EF6004",
+      "name": "BLUE REFLECTION Quartet",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DBD024EF6004",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DBD024EF6004/README.md"
+    },
+    {
+      "titleId": "0100DBD024EF6005",
+      "name": "BLUE REFLECTION Quartet",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DBD024EF6005",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DBD024EF6005/README.md"
+    },
+    {
       "titleId": "0100DBF01000A000",
       "name": "Burnout Paradise Remastered",
       "profileStatus": "profile_partial",
@@ -6609,6 +7187,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DC60167B4000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DC60167B4000/README.md"
+    },
+    {
+      "titleId": "0100DC800A602000",
+      "name": "GRID Autosport",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DC800A602000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DC800A602000/README.md"
     },
     {
       "titleId": "0100DCA0064A6000",
@@ -6696,6 +7291,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100E000191B4000/README.md"
     },
     {
+      "titleId": "0100E000276F6000",
+      "name": "The Wolf Among Us Remastered",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100E000276F6000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100E000276F6000/README.md"
+    },
+    {
       "titleId": "0100E05011350000",
       "name": "Wingspan",
       "profileStatus": "profile_partial",
@@ -6711,6 +7323,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100E05011350000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100E05011350000/README.md"
+    },
+    {
+      "titleId": "0100E0A01DD20000",
+      "name": "Beyond Good & Evil - 20th Anniversary Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100E0A01DD20000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100E0A01DD20000/README.md"
     },
     {
       "titleId": "0100E12013C1A000",
@@ -6779,6 +7408,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100E44016C22000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100E44016C22000/README.md"
+    },
+    {
+      "titleId": "0100E5E01C098000",
+      "name": "Darkest Dungeon II",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100E5E01C098000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100E5E01C098000/README.md"
     },
     {
       "titleId": "0100E65002BB8000",
@@ -7155,6 +7801,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100F43008C44000/README.md"
     },
     {
+      "titleId": "0100F57028F40000",
+      "name": "StarVaders",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100F57028F40000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100F57028F40000/README.md"
+    },
+    {
       "titleId": "0100F5D01DA3A000",
       "name": "Brain Memory Training Academy",
       "profileStatus": "profile_partial",
@@ -7221,6 +7884,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100F9600E746000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100F9600E746000/README.md"
+    },
+    {
+      "titleId": "0100F9F00C696000",
+      "name": "Crash™ Team Racing Nitro-Fueled",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100F9F00C696000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100F9F00C696000/README.md"
     },
     {
       "titleId": "0100FA801DB0A000",
@@ -7340,6 +8020,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/040000B0196AA000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/040000B0196AA000/README.md"
+    },
+    {
+      "titleId": "040012F028BC2000",
+      "name": "The Witcher 3: Wild Hunt — Nintendo Switch 2 Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/040012F028BC2000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/040012F028BC2000/README.md"
     },
     {
       "titleId": "040015100B514001",
@@ -7546,6 +8243,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/040074A01BF12000/README.md"
     },
     {
+      "titleId": "040074F013262001",
+      "name": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/040074F013262001",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/040074F013262001/README.md"
+    },
+    {
       "titleId": "040077201BE50000",
       "name": "Kirby Air Riders",
       "profileStatus": "profile_partial",
@@ -7731,6 +8445,40 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0400E95004038001",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0400E95004038001/README.md"
+    },
+    {
+      "titleId": "0400F2C0115B6001",
+      "name": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0400F2C0115B6001",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0400F2C0115B6001/README.md"
+    },
+    {
+      "titleId": "0400F5802371E000",
+      "name": "ELDEN RING Tarnished Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0400F5802371E000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0400F5802371E000/README.md"
     },
     {
       "titleId": "0400FF500E34A001",
