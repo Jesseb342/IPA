@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T02:14:37Z",
+  "generatedAt": "2026-12-08T18:42:51Z",
   "source": {
     "repository": "xinerqu/ns2ios-shell",
     "branch": "main",
-    "commit": "c4fb26ed6a4f0cc382ddec1cf39116d4bbdce076",
+    "commit": "790d79ec4862f7cea0e25ede64f4bf539a7f789d",
     "profilesPath": "dm/games"
   },
-  "count": 499,
+  "count": 514,
   "statusDefinitions": {
     "profile_available": "A game.tsv and shader_map.tsv exist in the upstream profile folder. This is not a guarantee of successful operation on every device.",
     "profile_partial": "The upstream folder exists, but one or more core profile files are missing.",
@@ -336,6 +336,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000AA018F24000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000AA018F24000/README.md"
+    },
+    {
+      "titleId": "01000AD01F94A000",
+      "name": "Tony Hawk's™ Pro Skater™ 3 + 4",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01000AD01F94A000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01000AD01F94A000/README.md"
     },
     {
       "titleId": "01000B20117B8000",
@@ -1766,6 +1783,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01003A30012C0000/README.md"
     },
     {
+      "titleId": "01003A8019D74000",
+      "name": "R-Type Tactics I • II Cosmos",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01003A8019D74000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01003A8019D74000/README.md"
+    },
+    {
       "titleId": "01003AF0200B0000",
       "name": "Rune Factory: Guardians of Azuma",
       "profileStatus": "profile_partial",
@@ -2276,6 +2310,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010049901D704000/README.md"
     },
     {
+      "titleId": "010049C0075F0000",
+      "name": "OPUS: The Day We Found Earth",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010049C0075F0000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010049C0075F0000/README.md"
+    },
+    {
       "titleId": "01004A4010FEA000",
       "name": "Bayonetta 3",
       "profileStatus": "profile_partial",
@@ -2699,6 +2750,40 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01005970258FE000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01005970258FE000/README.md"
+    },
+    {
+      "titleId": "010059D020C26000",
+      "name": "MARVEL Cosmic Invasion",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/010059D020C26000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/010059D020C26000/README.md"
+    },
+    {
+      "titleId": "01005B901F8EE000",
+      "name": "LEGO® Voyagers",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/01005B901F8EE000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/01005B901F8EE000/README.md"
     },
     {
       "titleId": "01005C600AC68000",
@@ -6560,6 +6645,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100CBF022E18000/README.md"
     },
     {
+      "titleId": "0100CC00102B4000",
+      "name": "Tony Hawk’s™ Pro Skater™ 1 + 2",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100CC00102B4000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100CC00102B4000/README.md"
+    },
+    {
       "titleId": "0100CC80140F8000",
       "name": "TRIANGLE STRATEGY",
       "profileStatus": "profile_partial",
@@ -7187,6 +7289,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DC60167B4000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DC60167B4000/README.md"
+    },
+    {
+      "titleId": "0100DC601B96E000",
+      "name": "Dungeons of Dreadrock - The Dead King's Secret",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100DC601B96E000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100DC601B96E000/README.md"
     },
     {
       "titleId": "0100DC800A602000",
@@ -7852,6 +7971,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100F7300B24E000/README.md"
     },
     {
+      "titleId": "0100F7901971C000",
+      "name": "Dungeons 4 - Nintendo Switch™ Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100F7901971C000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100F7901971C000/README.md"
+    },
+    {
       "titleId": "0100F7E00C70E000",
       "name": "Hogwarts Legacy",
       "profileStatus": "profile_partial",
@@ -7901,6 +8037,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100F9F00C696000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100F9F00C696000/README.md"
+    },
+    {
+      "titleId": "0100FA501AF90000",
+      "name": "Castlevania Dominus Collection",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0100FA501AF90000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0100FA501AF90000/README.md"
     },
     {
       "titleId": "0100FA801DB0A000",
@@ -8022,6 +8175,40 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/040000B0196AA000/README.md"
     },
     {
+      "titleId": "04000470212CE000",
+      "name": "Kunitsu-Gami: Path of the Goddess",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/04000470212CE000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/04000470212CE000/README.md"
+    },
+    {
+      "titleId": "0400101024F7A000",
+      "name": "Resident Evil 7 Biohazard Gold Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0400101024F7A000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0400101024F7A000/README.md"
+    },
+    {
       "titleId": "040012F028BC2000",
       "name": "The Witcher 3: Wild Hunt — Nintendo Switch 2 Edition",
       "profileStatus": "profile_partial",
@@ -8037,6 +8224,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/040012F028BC2000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/040012F028BC2000/README.md"
+    },
+    {
+      "titleId": "040013C00E930000",
+      "name": "Hollow Knight: Silksong – Nintendo Switch 2 Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/040013C00E930000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/040013C00E930000/README.md"
     },
     {
       "titleId": "040015100B514001",
@@ -8294,6 +8498,23 @@
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/04007EF01F8AE000/README.md"
     },
     {
+      "titleId": "04008C6024BB4000",
+      "name": "The Elder Scrolls V: Skyrim Anniversary Edition",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/04008C6024BB4000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/04008C6024BB4000/README.md"
+    },
+    {
       "titleId": "04008E001F098000",
       "name": "Nintendo Switch Sports Resort",
       "profileStatus": "profile_partial",
@@ -8326,6 +8547,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0400921025B32000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0400921025B32000/README.md"
+    },
+    {
+      "titleId": "04009570209F8000",
+      "name": "Hogwarts Legacy",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/04009570209F8000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/04009570209F8000/README.md"
     },
     {
       "titleId": "0400A3A01EE4C000",
@@ -8377,6 +8615,23 @@
       },
       "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0400C76024710000",
       "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0400C76024710000/README.md"
+    },
+    {
+      "titleId": "0400CA902660C000",
+      "name": "Devil May Cry 5",
+      "profileStatus": "profile_partial",
+      "testStatus": "not_independently_verified",
+      "files": {
+        "gameProfile": true,
+        "readme": true,
+        "shaderMap": false,
+        "shaderFacts": false,
+        "shaderPairs": false,
+        "psoManifest": false,
+        "smokeTestData": false
+      },
+      "profileUrl": "https://github.com/xinerqu/ns2ios-shell/tree/main/dm/games/0400CA902660C000",
+      "readmeUrl": "https://github.com/xinerqu/ns2ios-shell/blob/main/dm/games/0400CA902660C000/README.md"
     },
     {
       "titleId": "0400D4201C6EA000",
